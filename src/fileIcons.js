@@ -24,7 +24,8 @@ import {
   FileRs,
   FileArchive,
   FileVideo,
-  FileAudio
+  FileAudio,
+  FileLive
 } from './icons';
 
 // 文件类型图标映射（图标 + 颜色）
@@ -79,7 +80,9 @@ const fileTypeIcons = {
   rar: { icon: FileArchive, color: '#5c6bc0' },
   '7z': { icon: FileArchive, color: '#5c6bc0' },
   tar: { icon: FileArchive, color: '#8d6e63' },
-  gz: { icon: FileArchive, color: '#8d6e63' }
+  gz: { icon: FileArchive, color: '#8d6e63' },
+  // Live 组件包
+  live: { icon: FileLive, color: '#0d9488' }
 };
 
 export default fileTypeIcons;
