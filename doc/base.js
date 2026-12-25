@@ -73,6 +73,7 @@ const fileData = [
   },
   { name: 'package.json', type: 'file', status: 'modified' },
   { name: 'tsconfig.json', type: 'file' },
+  { name: 'untitled.live', type: 'file' },
   { name: '.gitignore', type: 'file' },
 ];
 

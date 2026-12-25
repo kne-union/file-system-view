@@ -39,6 +39,7 @@
 - **视频文件**: mp4, avi, mov, wmv, mkv, webm, flv
 - **音频文件**: mp3, wav, flac, aac, ogg, wma
 - **压缩文件**: zip, rar, 7z, tar, gz
+- **组件包**: live
 - **其他**: 默认文件图标
 
 ### 文件状态
